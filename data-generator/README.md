@@ -29,7 +29,7 @@ python3 data_generator.py
 python3 data_generator.py --interval 2
 
 # С указанием хоста
-python3 data_generator.py --mqtt-host 192.168.1.100 --mqtt-port 1883
+python3 data_generator.py --mqtt-host <mqtt-host> --mqtt-port 1883
 ```
 
 Остановить: `Ctrl+C`
